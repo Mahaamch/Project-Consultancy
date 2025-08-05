@@ -1,0 +1,184 @@
+<p class="small text-danger">Field names with * are Mandatory</p>
+                                            <h4 class="urdu-font"
+                                                style="color: black; font-weight: bold; text-align: right;"><b> کوٹ
+                                                    پیمائش </b></h4>
+<form method="POST" id="add_pentcoat_form">
+                                                @csrf
+                                                <input type="hidden"  name="coat_cust_id" value="{{$cust->id}}">
+                                                <div class="row urdu-font">
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="coat_lambia"
+                                                            style="color: black; font-weight: bold;">کوٹ
+                                                            لمبائی&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="number" autofocus name="coat_lambia"
+                                                            class="form-control form-control-sm" id="coat_lambia"
+                                                            required>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="coat_teera"
+                                                            style="color: black; font-weight: bold;">کوٹ
+                                                            تیرا&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="text" autofocus name="coat_teera"
+                                                            class="form-control form-control-sm" id="coat_teera"
+                                                            required>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="coat_bazo"
+                                                            style="color: black; font-weight: bold;">کوٹ
+                                                            بازو&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="text" name="coat_bazo"
+                                                            class="form-control form-control-sm" required
+                                                            id="coat_bazo">
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="coat_gala"
+                                                            style="color: black; font-weight: bold;">کوٹ گلا&nbsp;
+                                                            <strong class="text-danger">*</strong></label>
+                                                        <input type="text" name="coat_gala"
+                                                            class="form-control form-control-sm" id="coat_gala" required>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="coat_chati"
+                                                            style="color: black; font-weight: bold;">کوٹ چھاتی&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="text" name="coat_chati"
+                                                            class="form-control form-control-sm" required id="coat_chati">
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="coat_pait"
+                                                            style="color: black; font-weight: bold;">کوٹ پیٹ&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="text" name="coat_pait"
+                                                            class="form-control form-control-sm" required id="coat_pait">
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="coat_hip"
+                                                            style="color: black; font-weight: bold;">کوٹ ہپ&nbsp;<strong
+                                                                class="text-danger">*</strong></label>
+                                                        <input type="text" name="coat_hip"
+                                                            class="form-control form-control-sm" required>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label style="color: black; font-weight: bold;">کوٹ چاک
+                                                            ڈیزائن&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <div>
+                                                            <input type="radio" id="side_chak" checked
+                                                                name="coat_design_chak" value="سائیڈ چاک" required>
+                                                            <label for="side_chak">سائیڈ چاک</label>
+                                                            <input type="radio" id="back_chak" name="coat_design_chak"
+                                                                value="پیچھے چاک">
+                                                            <label for="back_chak">پیچھے چاک</label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label style="color: black; font-weight: bold;">کوٹ ڈیزائن
+                                                            بٹن&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <div>
+                                                            <input type="radio" id="1_button" checked
+                                                                name="coat_design_button" value="1 بٹن" required>
+                                                            <label for="1_button">1 بٹن</label>
+                                                            <input type="radio" id="2_button" name="coat_design_button"
+                                                                value="2 بٹن">
+                                                            <label for="2_button">2 بٹن</label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label style="color: black; font-weight: bold;">کوٹ پریس
+                                                        &nbsp;<strong class="text-danger">*</strong></label>
+                                                        <div>
+                                                            <input type="radio" id="normal_press" checked
+                                                                name="coat_design_press" value="عام پریس" required>
+                                                            <label for="normal_press">عام پریس</label>
+                                                            <input type="radio" id="double_press"
+                                                                name="coat_design_press" value="ڈبل پریس">
+                                                            <label for="double_press">ڈبل پریس</label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label style="color: black; font-weight: bold;">کوٹ
+                                                            آدھا&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <div>
+                                                            <input type="radio" id="yes_half" checked name="coat_half"
+                                                                value="ہاں" required>
+                                                            <label for="yes_half">ہاں</label>
+                                                            <input type="radio" id="no_half" name="coat_half"
+                                                                value="نہیں">
+                                                            <label for="no_half">نہیں</label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label style="color: black; font-weight: bold;">کوٹ
+                                                            کراس&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <div>
+                                                            <input type="radio" id="yes_cross" checked name="coat_cross"
+                                                                value="ہاں" required>
+                                                            <label for="yes_cross">ہاں</label>
+                                                            <input type="radio" id="no_cross" name="coat_cross"
+                                                                value="نہیں">
+                                                            <label for="no_cross">نہیں</label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label style="color: black; font-weight: bold;">کسٹمر کوٹ
+                                                            نوٹ&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="text" class="form-control form-control-sm"
+                                                            name="coat_cust_note" required>
+                                                    </div>
+                                                </div>
+                                                <h4 class="urdu-font"
+                                                    style="color: black; font-weight: bold; text-align: right;"><b>پینٹ
+                                                        کی پیمائش</b></h4>
+                                                <input type="hidden"  name="pent_cust_id" value="{{$cust->id}}">
+                                                <div class="row urdu-font">
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="pent_lambai"
+                                                            style="color: black; font-weight: bold;">پینٹ
+                                                            لمبائی&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="number" autofocus name="pent_lambai"
+                                                            class="form-control form-control-sm" id="pent_lambai"
+                                                            required>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="pent_paincha"
+                                                            style="color: black; font-weight: bold;">پینٹ
+                                                            پینچا&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="text" autofocus name="pent_paincha"
+                                                            class="form-control form-control-sm" id="pent_paincha"
+                                                            required>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="pent_thai"
+                                                            style="color: black; font-weight: bold;">پینٹ
+                                                            ٹھائی&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="text" name="pent_thai"
+                                                            class="form-control form-control-sm" required
+                                                            id="pent_thai">
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label for="pent_pinni"
+                                                            style="color: black; font-weight: bold;">پینٹ پنّی</label>
+                                                        <input type="text" name="pent_pinni"
+                                                            class="form-control form-control-sm" id="pent_pinni">
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label style="color: black; font-weight: bold;">پینٹ
+                                                            قسم&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <select name="pent_type" class="form-control form-control-sm"
+                                                            required>
+                                                            <option value="">براہ کرم قسم منتخب کریں</option>
+                                                            <option value="شارٹ بادی">شارٹ بادی</option>
+                                                            <option value="تنگ شکل">تنگ شکل</option>
+                                                            <option value="عام فٹنگ">عام فٹنگ</option>
+                                                            <option value="پلیٹ والی">پلیٹ والی</option>
+                                                        </select>
+                                                    </div>
+                                                    <div class="col-md-6 mt-1">
+                                                        <label style="color: black; font-weight: bold;">کسٹمر پینٹ
+                                                            نوٹ&nbsp;<strong class="text-danger">*</strong></label>
+                                                        <input type="text" class="form-control form-control-sm"
+                                                            name="pent_cust_note" required>
+                                                    </div>
+                                                </div>
+                                                <div class="modal-footer">
+                                                    <button type="submit" class="btn btn-sm btn-primary"
+                                                        id="add_pentcoat_btn">پیمائش شامل کریں</button>
+                                                </div>
+                                            </form>
